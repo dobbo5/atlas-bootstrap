@@ -8,6 +8,7 @@ const alert = ({ variant, message, dismissible, heading }) => `<div class="${cla
 
 export default {
   title: 'Components/Alert',
+  tags: ['atom'],
   render: alert,
   argTypes: {
     variant: { control: 'select', options: themeColors },

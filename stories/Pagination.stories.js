@@ -14,6 +14,7 @@ const pagination = ({ size, align, current }) => {
 
 export default {
   title: 'Components/Pagination',
+  tags: ['organism'],
   render: pagination,
   argTypes: {
     size: { control: 'inline-radio', options: ['', 'sm', 'lg'] },

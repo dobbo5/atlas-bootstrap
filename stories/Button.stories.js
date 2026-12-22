@@ -7,6 +7,7 @@ const button = ({ label, variant, outline, size, disabled, active }) => {
 
 export default {
   title: 'Components/Button',
+  tags: ['atom'],
   render: button,
   argTypes: {
     variant: { control: 'select', options: [...themeColors, 'link'] },
@@ -34,6 +35,7 @@ export const Sizes = {
 };
 
 export const States = {
+  tags: ['state'],
   render: (args) =>
     stack(
       row(button({ ...args, label: 'Default' }), button({ ...args, label: 'Active', active: true }), button({ ...args, label: 'Disabled', disabled: true })),

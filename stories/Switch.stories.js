@@ -7,6 +7,7 @@ const toggle = ({ label, checked, disabled, reverse }, { id }) => `<div class="f
 
 export default {
   title: 'Components/Switch',
+  tags: ['atom'],
   render: toggle,
   argTypes: {
     checked: { control: 'boolean' },
@@ -19,6 +20,7 @@ export default {
 export const Default = {};
 
 export const States = {
+  tags: ['state'],
   render: (args, context) =>
     stack(
       toggle({ label: 'Off' }, { id: `${context.id}-off` }),

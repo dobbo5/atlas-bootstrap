@@ -25,6 +25,7 @@ const table = ({ striped, hover, bordered, small, variant }) => `<div class="tab
 
 export default {
   title: 'Components/Table',
+  tags: ['organism'],
   render: table,
   argTypes: {
     striped: { control: 'boolean' },
@@ -43,6 +44,7 @@ export const Bordered = { args: { bordered: true } };
 export const Small = { args: { small: true } };
 
 export const RowStates = {
+  tags: ['state'],
   render: () => `<table class="table">
     <thead><tr><th scope="col">State</th><th scope="col">Meaning</th></tr></thead>
     <tbody>

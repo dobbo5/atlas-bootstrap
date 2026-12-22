@@ -9,6 +9,7 @@ const nav = ({ style, fill }) => `<ul class="${classes('nav', `nav-${style}`, fi
 
 export default {
   title: 'Components/Navs and tabs',
+  tags: ['organism'],
   render: nav,
   argTypes: {
     style: { control: 'inline-radio', options: ['tabs', 'pills', 'underline'] },

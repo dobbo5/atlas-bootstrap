@@ -7,6 +7,7 @@ const badge = ({ label, variant, pill, subtle }) => {
 
 export default {
   title: 'Components/Badge',
+  tags: ['atom'],
   render: badge,
   argTypes: {
     variant: { control: 'select', options: themeColors },

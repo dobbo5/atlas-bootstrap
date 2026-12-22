@@ -21,6 +21,7 @@ const modal = (args, context) => `<button type="button" class="btn btn-primary" 
 
 export default {
   title: 'Components/Modal',
+  tags: ['organism'],
   render: modal,
   argTypes: {
     size: { control: 'inline-radio', options: ['', 'sm', 'lg', 'xl'] },

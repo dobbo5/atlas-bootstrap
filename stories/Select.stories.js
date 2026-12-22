@@ -12,6 +12,7 @@ const select = ({ label, size, disabled, state, multiple }, { id }) => `<div>
 
 export default {
   title: 'Components/Select',
+  tags: ['atom'],
   render: select,
   argTypes: {
     size: { control: 'inline-radio', options: ['', 'sm', 'lg'] },
@@ -30,6 +31,7 @@ export const Sizes = {
 };
 
 export const States = {
+  tags: ['state'],
   render: (args, context) =>
     stack(
       select({ ...args, label: 'Valid', state: 'valid' }, { id: `${context.id}-valid` }),
