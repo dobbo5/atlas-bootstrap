@@ -19,6 +19,7 @@ const toast = ({ title, message, variant }, { show = true } = {}) => `<div class
 
 export default {
   title: 'Components/Toast',
+  tags: ['organism'],
   render: (args) => toast(args),
   argTypes: {
     variant: { control: 'select', options: ['', ...themeColors] },

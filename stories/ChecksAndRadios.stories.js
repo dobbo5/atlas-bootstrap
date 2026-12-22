@@ -9,6 +9,7 @@ const base = { type: 'checkbox', checked: false, disabled: false, inline: false,
 
 export default {
   title: 'Components/Checks and radios',
+  tags: ['atom'],
   render: check,
   argTypes: {
     type: { control: 'inline-radio', options: ['checkbox', 'radio'] },
@@ -23,6 +24,7 @@ export default {
 export const Checkbox = {};
 
 export const CheckboxStates = {
+  tags: ['state'],
   render: (args, { id }) => {
     const html = stack(
       check({ ...base, label: 'Unchecked' }, { id: `${id}-a` }),

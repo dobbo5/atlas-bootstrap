@@ -23,6 +23,7 @@ const dropdown = ({ label, variant, size, direction, split }) => {
 
 export default {
   title: 'Components/Dropdown',
+  tags: ['organism'],
   render: dropdown,
   argTypes: {
     variant: { control: 'select', options: ['primary', 'secondary', 'outline-secondary', 'accent'] },

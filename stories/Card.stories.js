@@ -12,6 +12,7 @@ const card = ({ title, text, header, footer, border }) => `<div class="${classes
 
 export default {
   title: 'Components/Card',
+  tags: ['organism'],
   render: card,
   argTypes: {
     border: { control: 'select', options: ['', 'primary', 'accent', 'success', 'danger'] },

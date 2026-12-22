@@ -14,6 +14,7 @@ const formControl = ({ label, placeholder, type, size, disabled, readonly, state
 
 export default {
   title: 'Components/Form control',
+  tags: ['atom'],
   render: formControl,
   argTypes: {
     type: { control: 'select', options: ['text', 'email', 'password', 'number', 'search'] },
@@ -35,6 +36,7 @@ export const Sizes = {
 };
 
 export const States = {
+  tags: ['state'],
   render: (args, context) =>
     stack(
       formControl({ ...args, label: 'Valid', state: 'valid' }, { id: `${context.id}-valid` }),

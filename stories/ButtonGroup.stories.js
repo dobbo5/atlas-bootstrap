@@ -8,6 +8,7 @@ const buttonGroup = ({ variant, size, vertical }) => {
 
 export default {
   title: 'Components/Button group',
+  tags: ['organism'],
   render: buttonGroup,
   argTypes: {
     variant: { control: 'select', options: ['primary', 'outline-primary', 'outline-secondary', 'accent'] },
