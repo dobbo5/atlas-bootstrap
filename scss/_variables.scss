@@ -1,0 +1,103 @@
+// Atlas overrides of Bootstrap's defaults.
+// Loaded after Bootstrap's functions and before its variables.
+
+// Color palette
+$gray-100: #f6f7f9 !default;
+$gray-200: #eceef2 !default;
+$gray-300: #dde1e8 !default;
+$gray-400: #c4cad5 !default;
+$gray-500: #9ba3b3 !default;
+$gray-600: #5f6879 !default;
+$gray-700: #444c5c !default;
+$gray-800: #2b313d !default;
+$gray-900: #191d26 !default;
+
+$indigo: #4338ca !default;
+$teal:   #0f766e !default;
+$green:  #15803d !default;
+$red:    #c0262d !default;
+$yellow: #f5b301 !default;
+$cyan:   #0e7490 !default;
+
+// Theme colors
+$primary:   $indigo !default;
+$secondary: $gray-600 !default;
+$success:   $green !default;
+$info:      $cyan !default;
+$warning:   $yellow !default;
+$danger:    $red !default;
+$light:     $gray-100 !default;
+$dark:      $gray-900 !default;
+$accent:    $teal !default;
+
+$min-contrast-ratio: 4.5 !default;
+
+// Body
+$body-color: $gray-900 !default;
+$body-bg:    #fff !default;
+
+// Spacing
+$spacer: 1rem !default;
+$spacers: (
+  0: 0,
+  1: $spacer * .25,
+  2: $spacer * .5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 2.5,
+  6: $spacer * 4,
+  7: $spacer * 6,
+) !default;
+
+// Typography
+$font-family-sans-serif: "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !default;
+$font-family-base: $font-family-sans-serif !default;
+$font-size-base: .9375rem !default;
+$line-height-base: 1.55 !default;
+$headings-font-weight: 650 !default;
+$headings-line-height: 1.25 !default;
+
+// Shape and elevation
+$border-color: $gray-300 !default;
+$border-radius:     .5rem !default;
+$border-radius-sm:  .375rem !default;
+$border-radius-lg:  .75rem !default;
+$border-radius-xl:  1rem !default;
+$border-radius-xxl: 1.5rem !default;
+
+$box-shadow:    0 .25rem .75rem rgba($gray-900, .1) !default;
+$box-shadow-sm: 0 1px 2px rgba($gray-900, .08) !default;
+$box-shadow-lg: 0 1rem 2.5rem rgba($gray-900, .16) !default;
+
+// Focus
+$focus-ring-width: .2rem !default;
+$focus-ring-opacity: .35 !default;
+
+// Buttons and inputs
+$input-btn-padding-y:    .5rem !default;
+$input-btn-padding-x:    .875rem !default;
+$input-btn-padding-y-sm: .3125rem !default;
+$input-btn-padding-x-sm: .625rem !default;
+$input-btn-padding-y-lg: .6875rem !default;
+$input-btn-padding-x-lg: 1.25rem !default;
+$btn-font-weight: 550 !default;
+
+// Cards
+$card-spacer-y: 1.25rem !default;
+$card-spacer-x: 1.25rem !default;
+$card-cap-bg: transparent !default;
+$card-box-shadow: $box-shadow-sm !default;
+
+// Badges
+$badge-font-weight: 600 !default;
+$badge-padding-y: .35em !default;
+$badge-padding-x: .6em !default;
+
+// Tables
+$table-cell-padding-y: .75rem !default;
+$table-cell-padding-x: 1rem !default;
+$table-th-font-weight: 600 !default;
+
+// Modals and toasts
+$modal-content-border-radius: $border-radius-xl !default;
+$toast-background-color: #fff !default;

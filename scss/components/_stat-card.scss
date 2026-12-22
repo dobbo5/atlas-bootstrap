@@ -1,0 +1,12 @@
+.stat-card-label {
+  margin-bottom: map-get($spacers, 1);
+  font-size: $small-font-size;
+  color: var(--#{$prefix}secondary-color);
+}
+
+.stat-card-value {
+  margin-bottom: 0;
+  font-size: $h2-font-size;
+  font-weight: $headings-font-weight;
+  font-variant-numeric: tabular-nums;
+}

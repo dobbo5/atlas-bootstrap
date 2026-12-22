@@ -1,0 +1,19 @@
+// Atlas dark color mode (data-bs-theme="dark").
+// Loaded after _variables.scss and before Bootstrap's variables: some of these
+// ($body-bg-dark, $body-color-dark) are declared in Bootstrap's _variables.scss.
+
+$body-color-dark: #dfe2ea !default;
+$body-bg-dark:    #12151c !default;
+$body-secondary-color-dark: rgba($body-color-dark, .72) !default;
+$body-secondary-bg-dark: #1c202a !default;
+$body-tertiary-color-dark: rgba($body-color-dark, .5) !default;
+$body-tertiary-bg-dark:  #171b23 !default;
+$body-emphasis-color-dark: #fff !default;
+$border-color-dark: #303644 !default;
+
+$link-color-dark: tint-color($primary, 50%) !default;
+$link-hover-color-dark: tint-color($primary, 65%) !default;
+
+$primary-text-emphasis-dark: tint-color($primary, 55%) !default;
+$primary-bg-subtle-dark:     shade-color($primary, 72%) !default;
+$primary-border-subtle-dark: shade-color($primary, 35%) !default;

@@ -1,0 +1,12 @@
+// New theme colors also need their text, subtle background and subtle border.
+// https://getbootstrap.com/docs/5.3/customize/color-modes/#adding-theme-colors
+
+// Light mode
+$theme-colors-text: map-merge($theme-colors-text, ("accent": shade-color($accent, 40%)));
+$theme-colors-bg-subtle: map-merge($theme-colors-bg-subtle, ("accent": tint-color($accent, 88%)));
+$theme-colors-border-subtle: map-merge($theme-colors-border-subtle, ("accent": tint-color($accent, 60%)));
+
+// Dark mode
+$theme-colors-text-dark: map-merge($theme-colors-text-dark, ("accent": tint-color($accent, 55%)));
+$theme-colors-bg-subtle-dark: map-merge($theme-colors-bg-subtle-dark, ("accent": shade-color($accent, 72%)));
+$theme-colors-border-subtle-dark: map-merge($theme-colors-border-subtle-dark, ("accent": shade-color($accent, 35%)));

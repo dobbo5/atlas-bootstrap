@@ -1,0 +1,21 @@
+.status-dot {
+  --atlas-status-color: var(--#{$prefix}secondary);
+
+  display: inline-flex;
+  align-items: center;
+  gap: map-get($spacers, 2);
+
+  &::before {
+    content: "";
+    width: .5rem;
+    height: .5rem;
+    border-radius: 50%;
+    background-color: var(--atlas-status-color);
+  }
+}
+
+@each $state in "success", "warning", "danger", "info" {
+  .status-dot-#{$state} {
+    --atlas-status-color: var(--#{$prefix}#{$state});
+  }
+}

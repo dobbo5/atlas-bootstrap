@@ -1,0 +1,12 @@
+.empty-state {
+  padding: map-get($spacers, 6) map-get($spacers, 4);
+  text-align: center;
+  border: $border-width dashed var(--#{$prefix}border-color);
+  border-radius: var(--#{$prefix}border-radius-lg);
+}
+
+@include color-mode(dark) {
+  .empty-state {
+    background-color: var(--#{$prefix}tertiary-bg);
+  }
+}

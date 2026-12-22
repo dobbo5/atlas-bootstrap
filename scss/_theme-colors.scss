@@ -1,0 +1,8 @@
+// Extends $theme-colors with the Atlas accent color.
+// https://getbootstrap.com/docs/5.3/customize/sass/#add-to-map
+
+$atlas-theme-colors: (
+  "accent": $accent,
+) !default;
+
+$theme-colors: map-merge($theme-colors, $atlas-theme-colors);
